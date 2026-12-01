@@ -4,11 +4,9 @@
 
 ## AIソリューション
 
+- [受託開発](https://moment-tokyo.jp/#development): フルオーダーのシステム開発。スモール100万円〜、スタンダード500万円〜、エンタープライズ要相談。税別、規模・要件により異なる
 - [AI研修](https://moment-tokyo.jp/#training): 全11時間の研修と3ヶ月間のチャットフォロー。1人20万円税別。補助金は適用条件・審査あり
 - [AI顧問](https://moment-tokyo.jp/#advisory): AI戦略、業務改善、ツール選定、社内研修設計。ライト・スタンダード・プレミアム。開発作業は含まない
-- [AX Launch](https://moment-tokyo.jp/#ax-launch): AIコンサルティングと専用AIエージェントの開発・導入。月額40万円／社、6ヶ月。AI・クラウド利用料等は別途
-- [受託開発](https://moment-tokyo.jp/#development): フルオーダーのシステム開発。スモール100万円〜、スタンダード500万円〜、エンタープライズ要相談。税別、規模・要件により異なる
-
 - [FDE](https://moment-tokyo.jp/#fde): 現場に入り込むAIエンジニア
 
 ## その他の事業と会社情報
