@@ -36,3 +36,15 @@ body{font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Noto Sans J
 h2,.section-head h2,.editorial-heading h2,.regional .section-head h2{font-size:28px;line-height:1.65}.intro .section-head,.intro-grid,.approach .section-head{display:block}.intro .large-copy{font-size:18px}.about-promises{margin:30px 0 0}.body-copy p{font-size:14px}.editorial-heading{display:block;margin-bottom:36px}.editorial-heading>p{padding:0;font-size:14px}.business-group-title h3{font-size:21px}.business-card-grid,.beyond-overview-grid{grid-template-columns:1fr;gap:32px}.business-card-grid .business-card>a{display:flex;gap:0}.business-card-grid .business-card figure,.beyond-overview-grid .business-card figure{aspect-ratio:16/9;margin-bottom:20px}.card-title h3,.beyond-overview-grid .card-title h3{font-size:23px}.business-card-copy .eyebrow{font-size:9px}.business-card-copy>p:not(.eyebrow){font-size:14px;margin-top:12px}.business-card .card-more{font-size:11px}.business-consult{padding:28px}.business-consult h3{font-size:24px;margin:14px 0}.beyond-overview{margin-top:52px}.approach-grid{gap:30px}.approach-grid h3{font-size:19px}.partners{gap:28px}.recruit h2,.message-teaser-copy h2{font-size:28px}.recruit-copy,.message-teaser-copy{padding:40px 22px}.statement.statement-belief{font-size:clamp(17px,5.5vw,38px);padding:40px 16px;white-space:normal}.contact h2{font-size:30px}.contact-link{font-size:16px;min-width:0}.company dl>div{font-size:13px}.footer-top{gap:20px}
 }
 @media(prefers-reduced-motion:reduce){.moment-logo-intro{display:none}.editorial-reveal.is-animated,.polished-home .hero-title h1{animation:none!important}.business-card figure img{transition:none}}
+
+/* Match the visible artwork inside the HiroshimAI logo frame. */
+.partners .partner-logo .aichi-core-logo {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: 68px;
+  margin: 0;
+  background-color: #a63b2c;
+  -webkit-mask: url("/aichi-core.webp") center / 98% auto no-repeat;
+  mask: url("/aichi-core.webp") center / 98% auto no-repeat;
+}
