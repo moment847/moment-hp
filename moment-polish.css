@@ -48,3 +48,10 @@ h2,.section-head h2,.editorial-heading h2,.regional .section-head h2{font-size:2
   -webkit-mask: url("/aichi-core.webp") center / 98% auto no-repeat;
   mask: url("/aichi-core.webp") center / 98% auto no-repeat;
 }
+
+.partners article {
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto;
+}
+.partners article h3 { line-height: 1.6; }
+.partners article .text-link { justify-self: start; }
