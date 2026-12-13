@@ -1,0 +1,24 @@
+body.inquiry{background:#f7f7f5;color:#14202a;letter-spacing:.02em}
+.inquiry header{margin:0;padding:12px 5%;border-bottom:1px solid #dae0e4;box-shadow:none}
+.inquiry header .back{font-weight:500;border-bottom:1px solid #ff5a28;padding:8px 0}
+.inquiry main:not(.thanks){display:grid;grid-template-columns:1fr 1.45fr;gap:6vw;max-width:1250px;margin:clamp(60px,7vw,102px) auto;padding-inline:5%}
+.inquiry .intro{align-self:start;position:sticky;top:150px}
+.inquiry .intro h1,.inquiry .thanks h1{font-size:clamp(28px,3.25vw,48px);letter-spacing:.035em;font-weight:600}
+.inquiry .intro p:last-child{font-size:15px;line-height:2.15;color:#505b62;max-width:26em}
+.inquiry .intro p:last-child br{display:none}
+.inquiry .eyebrow{font:600 12px/1.4 Arial;letter-spacing:.17em;color:#14202a;display:flex;align-items:center;gap:16px}
+.inquiry .eyebrow:before{content:"";width:34px;height:2px;background:#ff5a28}
+.inquiry form{padding:clamp(25px,3.6vw,56px);border-top:3px solid #ff5a28;min-width:0}
+.inquiry form input:not([type=checkbox]),.inquiry select,.inquiry textarea{background:#f9fafb;border:1px solid #ccd2d5;border-radius:4px;font-size:16px;min-width:0;max-width:100%}
+.inquiry form button{border-radius:44px;background:#101e2a;padding:17px 26px}
+.inquiry form button:hover{background:#ae390e}
+.inquiry footer{background:white}
+@media(max-width:840px){
+ .inquiry main:not(.thanks){display:block;max-width:670px;margin-top:38px}
+ .inquiry .intro{position:static;margin-bottom:32px}
+ .inquiry .intro p:last-child{max-width:none;font-size:14px}
+ .inquiry .intro h1{margin:16px 0}
+ .inquiry .thanks{margin-inline:5%}
+ .inquiry form{padding:26px 5%}
+ .inquiry header{padding:7px 5%}
+}
