@@ -1,0 +1,98 @@
+/* Consultation feature, shared with the AX-Engine inquiry form. */
+.ax-consult{display:grid;grid-template-columns:44% minmax(0,1fr);margin-top:clamp(48px,5vw,80px);background:#fff;color:#111e29;isolation:isolate}
+.ax-detail{margin-bottom:clamp(64px,7vw,112px)}
+.ax-detail .ax-story{background:#f4f6f7}
+.ax-art{background:#000 url('/ax-horizon.webp') center top/cover no-repeat;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:17px;overflow:hidden;min-width:0;padding:12% 0 0}
+.ax-art img{width:62%;max-width:405px;display:block;height:auto}
+.ax-art span{color:#dce4f2;font:500 13px/1.5 "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em}
+.ax-story{padding:clamp(34px,4vw,70px);align-self:stretch}
+.ax-story .ax-label{display:flex;align-items:center;gap:14px;font-weight:600;font-size:13px;letter-spacing:.14em}
+.ax-label:before{content:"";width:32px;height:2px;background:#ff5a28}
+.ax-story #ax-heading{font-size:clamp(23px,2.25vw,38px);font-weight:600;line-height:1.5;letter-spacing:.025em;margin:16px 0 22px}
+.ax-story p:not(.ax-label){max-width:39em;letter-spacing:.035em;font-size:clamp(14px,1.04vw,17px);line-height:2;color:#384852;margin:12px 0 0}
+.ax-story .ax-primary{display:inline-flex;gap:26px;align-items:center;justify-content:space-between;background:#101f2b;color:#fff;border-radius:48px;line-height:1.6;font-size:14px;font-weight:600;letter-spacing:.035em;padding:16px 24px;margin-top:28px;transition:background .2s}
+.ax-primary span{font:400 20px/1 Arial;color:#ff835c}
+.ax-primary:hover{background:#b73a0e}
+.ax-primary:hover span{color:white}
+.ax-primary:focus-visible{outline:3px solid #ff5a28;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){
+ .ax-consult.in-view .ax-art img{animation:ax-lift .94s cubic-bezier(.2,.75,.22,1) both}
+ .ax-consult.in-view .ax-art span{animation:ax-lift .94s .15s cubic-bezier(.2,.75,.22,1) both}
+}
+@keyframes ax-lift{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:920px){
+ .ax-consult{grid-template-columns:40% minmax(0,1fr)}
+ .ax-art img{width:78%}
+ .ax-story{padding:30px}
+}
+@media(max-width:760px){
+ .ax-consult{grid-template-columns:1fr}
+ .ax-consult .ax-art{aspect-ratio:1.83;gap:9px;padding-top:9%}
+ .ax-consult .ax-art img{width:62%}
+ .ax-art span{font-size:11px}
+ .ax-story{padding:28px clamp(17px,5.7vw,40px) 32px}
+ .ax-story #ax-heading{font-size:clamp(19px,5.45vw,28px);margin:14px 0 16px;letter-spacing:.01em}
+ .ax-story .ax-label{font-size:12px}
+ .ax-story .ax-primary{display:flex;gap:6px;font-size:clamp(12px,3.3vw,15px);padding:16px 18px;max-width:330px;margin-top:23px}
+ .ax-primary span{font-size:16px}
+ #contact .contact-bottom>p br{display:none}
+}
+/* Keep all inquiry interactions still, including for motion-enabled devices. */
+.inquiry [hidden]{display:none!important}
+.inquiry .intro{position:static;min-width:0}
+.inquiry .intro #inquiry-title{margin:20px 0 24px;font-size:clamp(27px,3.04vw,44px);letter-spacing:.015em;outline:none}
+.inquiry .intro p:not(.eyebrow){font-size:15px;line-height:2.07;color:#3e4a54;margin:14px 0;max-width:36em}
+.inquiry .ax-art{background-size:100% auto;background-position:center 34%;min-height:116px;aspect-ratio:2.25;padding-top:11%;margin-bottom:22px}
+.inquiry .ax-art img{width:58%;max-width:280px}
+.inquiry .ax-invite{margin:32px auto 0;background:white}
+.inquiry .ax-invite .ax-art{margin-bottom:0}
+.inquiry .ax-invite>div+div{padding:24px 7% 28px}
+.inquiry .intro h2{font-size:clamp(16px,1.32vw,20px);line-height:1.6;letter-spacing:.02em;margin:0}
+.inquiry .intro .ax-invite p{font-size:14px;line-height:1.95}
+#ax-switch,.ax-skip{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:14px;line-height:1.7;border-bottom:1px solid #f15b2f;text-decoration:none;min-height:44px}
+#ax-switch span{color:#ca4211}
+.inquiry .ax-cases{margin-top:36px}
+.inquiry .ax-cases h2{margin-bottom:18px}
+.inquiry details{border-top:1px solid #cfd4d8}
+.inquiry details:last-child{border-bottom:1px solid #cfd4d8}
+.inquiry summary{display:flex;gap:8px;align-items:center;padding:15px 0;min-height:54px;font-weight:600;cursor:pointer;list-style:none;font-size:14px;line-height:1.75}
+.inquiry summary::-webkit-details-marker{display:none}
+.inquiry summary:after{content:"＋";color:#c64416;margin-left:auto;line-height:1;font-size:19px;font-weight:500}
+.inquiry details[open]>summary:after{content:"－"}
+.inquiry .intro .ax-cases details p{font-size:14px;line-height:1.95;margin:0 0 16px}
+.inquiry summary:focus-visible{outline:2px solid #d84d1e;outline-offset:3px}
+.inquiry #inquiry-form{align-self:start;scroll-margin-top:110px}
+.ax-skip{display:none}
+.inquiry #ax-prep{margin:-14px 0 24px}
+.inquiry #ax-label{font-weight:700}
+.ax-help{font-size:12px;line-height:1.85;color:#55616c;margin:0 0 14px}
+#ax-check{border:1px solid #d1dbe3;background:#f6f8fb;padding:0 clamp(12px,1.7vw,22px)}
+#ax-check small{font-size:11px;color:#57646d;font-weight:400}
+#ax-check fieldset{min-width:0;border:0;margin:0;padding:0}
+#ax-check legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#ax-check label{display:block;font-size:13px;line-height:1.8;font-weight:600;min-width:0}
+#ax-check :is(input,select){background:#fff;font-weight:400;font-size:16px;width:100%;min-width:0;margin-top:8px;line-height:1.6;padding:10px}
+.ax-time{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.ax-result{border-left:2px solid #ef5b2a;padding:0 0 0 13px;font-size:14px;line-height:1.8;margin:16px 0}
+.ax-result strong{display:block;margin:10px 0 4px}
+.ax-result p{margin:0}
+#ax-total{font-size:13px;font-weight:500}
+@media(max-width:840px){
+ .inquiry .intro #inquiry-title{font-size:clamp(25px,6.65vw,35px);margin:16px 0 20px}
+ .inquiry .intro p:not(.eyebrow){font-size:14px;margin:12px 0;line-height:1.95}
+ .inquiry .intro .ax-art{aspect-ratio:2.45;background-position:center 32%}
+ .inquiry .ax-cases{margin-top:25px}
+ .inquiry .ax-cases h2{margin-bottom:12px}
+ .inquiry .ax-skip{display:inline-flex;margin-top:16px}
+ .inquiry .ax-invite{margin-top:18px}
+ .inquiry .ax-invite>div+div{padding:19px 6%}
+ .inquiry .intro .ax-invite p{font-size:13px}
+ .inquiry #inquiry-form{scroll-margin-top:82px}
+}
+@media(max-width:390px){
+ #ax-check label{font-size:12px}
+ #ax-check summary{font-size:13px}
+ .ax-time{gap:8px}
+ .inquiry #service{padding-inline:6px}
+ .inquiry form button{padding-inline:18px}
+}

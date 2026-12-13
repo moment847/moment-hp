@@ -7,6 +7,8 @@
 
 ## AIソリューション
 
+- [AI活用の無料相談](https://moment-tokyo.jp/contact?service=ax-engine): 初回相談では担当者がAX-Engineを使い、業務の流れと負担を整理して、AIの適用範囲、実現に必要な条件、最初に試す内容を検討します。
+
 - [受託開発](https://moment-tokyo.jp/solutions#development): 業務に合わせたシステム開発。要件に応じて個別見積
 - [AI研修](https://moment-tokyo.jp/solutions#training): 業務に合わせて研修を設計。1人あたり15〜30万円（税別）。補助金は適用条件・審査あり
 - [AI顧問](https://moment-tokyo.jp/solutions#advisory): AI活用の優先順位、技術選定、施策の振り返りを支援。相談テーマや頻度に応じて個別に提案
