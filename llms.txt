@@ -1,11 +1,11 @@
 # moment株式会社
 
-> Shape the Moment. 人の意志とテクノロジーで変化をつくる。構想から現場の実行まで、徹底した伴走と圧倒的なスピード感で支援します。
+> momentは、企業の経営課題を起点に、AIの活用戦略からシステム開発、現場への定着までを支援するテクノロジーコンサルティングファームです。
 
 - [私たちについて](https://moment-tokyo.jp/about)
 - [事業内容](https://moment-tokyo.jp/services)
 
-## AIソリューション
+## テクノロジーコンサルティングとAIソリューション
 
 - [AI活用の無料相談](https://moment-tokyo.jp/contact?service=ax-engine): 初回相談では担当者がAX-Engineを使い、業務の流れと負担を整理して、AIの適用範囲、実現に必要な条件、最初に試す内容を検討します。
 
@@ -17,6 +17,7 @@
 ## その他の事業と会社情報
 
 - [営業代行](https://moment-tokyo.jp/business#sales): 法人向け・個人向けの営業活動支援
+- [デジタルマーケティング](https://moment-tokyo.jp/business#digital-marketing): SNSの戦略設計、コンテンツ制作、分析と改善
 - [教育事業 Actify](https://actify.moment-tokyo.jp/): 大学受験に向けたオンライン学習コーチング
 - [代表・役員挨拶](https://moment-tokyo.jp/message): 代表挨拶　代表取締役 佐々木 雄光。開発事業部責任者 赤本陽大、AX事業部責任者 齋藤新太、営業事業部責任者 小川真弘の挨拶
 - [会社概要](https://moment-tokyo.jp/company): 2026年設立。東京都港区西麻布2-25-18 麻布パレスビル 2F

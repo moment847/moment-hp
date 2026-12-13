@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" fill="none">
+ <defs>
+  <linearGradient id="light" x1="100" y1="780" x2="1150" y2="30" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#FF581A" stop-opacity="0"/>
+   <stop offset=".27" stop-color="#FF5423"/>
+   <stop offset=".54" stop-color="#FFA063"/>
+   <stop offset=".82" stop-color="#FF511A"/>
+   <stop offset="1" stop-color="#FF7E42" stop-opacity=".16"/>
+  </linearGradient>
+  <path id="arc" d="M-50 904 550 476C733 345 715 595 926 452L1418 118"/>
+ </defs>
+ <g stroke="url(#light)" stroke-width="1.35">
+  <use href="#arc" transform="translate(0 -36) rotate(3.8500000000000005 670 485)" opacity="1.00"/>
+  <use href="#arc" transform="translate(4 -32) rotate(3.3000000000000003 670 485)" opacity="0.95"/>
+  <use href="#arc" transform="translate(8 -28) rotate(2.75 670 485)" opacity="0.91"/>
+  <use href="#arc" transform="translate(12 -24) rotate(2.2 670 485)" opacity="0.86"/>
+  <use href="#arc" transform="translate(16 -20) rotate(1.6500000000000001 670 485)" opacity="0.82"/>
+  <use href="#arc" transform="translate(20 -16) rotate(1.1 670 485)" opacity="0.77"/>
+  <use href="#arc" transform="translate(24 -12) rotate(0.55 670 485)" opacity="0.72"/>
+  <use href="#arc" transform="translate(28 -8) rotate(0 670 485)" opacity="0.68"/>
+  <use href="#arc" transform="translate(32 -4) rotate(-0.55 670 485)" opacity="0.63"/>
+  <use href="#arc" transform="translate(36 0) rotate(-1.1 670 485)" opacity="0.59"/>
+  <use href="#arc" transform="translate(40 4) rotate(-1.6500000000000001 670 485)" opacity="0.54"/>
+  <use href="#arc" transform="translate(44 8) rotate(-2.2 670 485)" opacity="0.49"/>
+  <use href="#arc" transform="translate(48 12) rotate(-2.75 670 485)" opacity="0.45"/>
+  <use href="#arc" transform="translate(52 16) rotate(-3.3000000000000003 670 485)" opacity="0.40"/>
+  <use href="#arc" transform="translate(56 20) rotate(-3.8500000000000005 670 485)" opacity="0.36"/>
+  <use href="#arc" transform="translate(60 24) rotate(-4.4 670 485)" opacity="0.31"/>
+  <use href="#arc" transform="translate(64 28) rotate(-4.95 670 485)" opacity="0.26"/>
+  <use href="#arc" transform="translate(68 32) rotate(-5.5 670 485)" opacity="0.22"/>
+  <use href="#arc" transform="translate(72 36) rotate(-6.050000000000001 670 485)" opacity="0.17"/>
+  <use href="#arc" transform="translate(76 40) rotate(-6.6000000000000005 670 485)" opacity="0.13"/>
+ </g>
+</svg>
