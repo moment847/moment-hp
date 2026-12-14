@@ -66,7 +66,7 @@
   controls.hidden = false;
   update();
 })();
-// Animate newly visible editorial images and lists only once.
+// Animate newly visible text and lists only once.
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   if ('IntersectionObserver' in window && !reduce.matches) {
@@ -76,7 +76,7 @@
         observer.unobserve(entry.target);
       }
     }, {rootMargin:'0px 0px -6%'});
-    document.querySelectorAll('.portrait-block figure,.officer-card,.moment-layout,.representative-intro,.subpage .container')
+    document.querySelectorAll('.moment-layout,.representative-intro,.subpage .container')
       .forEach(item => observer.observe(item));
   }
   function openRelatedService() {

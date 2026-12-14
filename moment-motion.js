@@ -5,14 +5,13 @@
   const selectors=[
     '.section-head', '#about .intro-grid>.large-copy', '#about .intro-grid .body-copy>p',
     '#about .intro-grid .body-copy>.text-link', '.about-promises>div',
-    '.offering-visual', '.offering-copy>*', '.beyond-head',
-    '.beyond-image', '.beyond-card .service-main>*', '.approach-grid article',
-    '.regional-copy', '.partners article', '.recruit>figure',
+    '.offering-copy>*', '.beyond-head',
+    '.beyond-card .service-main>*', '.approach-grid article',
+    '.regional-copy', '.partners article',
     '.recruit-copy>*', '.company dl>div', '.message-teaser-copy>*',
     '.contact h2', '.contact .contact-bottom'
   ];
   const elements=[...document.querySelectorAll(selectors.join(','))];
-  // Observe stable layout boxes, never the animated or clipped image itself.
   const observer=new IntersectionObserver(entries=>{
     for(const entry of entries){
       const box=entry.target;
@@ -20,15 +19,11 @@
         if(box.dataset.motionState==='shown')continue;
         if(reduced.matches){observer.unobserve(box);continue;}
         box.dataset.motionState='shown';
-        const photo=box.matches('.offering-visual,.beyond-image,.recruit>figure');
-        const target=photo?box.querySelector('img'):box;
-        if(!target)continue;
         active.get(box)?.cancel();
-        const frames=reduced.matches?
-          [{opacity:.65},{opacity:1}]:
-          photo?[{clipPath:'inset(0 100% 0 0)',transform:'scale(1.04)'},{clipPath:'inset(0 0% 0 0)',transform:'scale(1)'}]:
-          [{opacity:.12,transform:'translateY(34px)'},{opacity:1,transform:'translateY(0)'}];
-        const animation=target.animate(frames,{duration:photo?700:550,easing:'cubic-bezier(.16,1,.3,1)',fill:'none'});
+        const animation=box.animate(
+          [{opacity:.12,transform:'translateY(34px)'},{opacity:1,transform:'translateY(0)'}],
+          {duration:550,easing:'cubic-bezier(.16,1,.3,1)'}
+        );
         active.set(box,animation);
         animation.onfinish=()=>active.delete(box);
       }

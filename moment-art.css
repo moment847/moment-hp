@@ -314,3 +314,8 @@ main .message-chapter .chapter-body p.message-emphasis {font-family:var(--book);
   .representative-accordion .message-toc {grid-template-columns:1fr}
   .representative-accordion .message-chapter header h2 {font-size:18px}
 }
+
+/* The arrow follows the link color and stays square at mobile text sizes. */
+.ne-arrow {display:inline-block;vertical-align:-.125em;flex:none;width:1em;height:1em;pointer-events:none}
+:is(span,b) > .ne-arrow {display:block}
+:is(span,b):has(> .ne-arrow) {flex-shrink:0}

@@ -147,11 +147,9 @@ body .skip:focus{z-index:1000}
   .moment-list dt,.moment-list dd{font-size:14px}
 }
 @media(prefers-reduced-motion:no-preference){
-  .cinema-frame.current,.page-front>img{animation:cityGlide 11s var(--ease-out) both}
-  .cinema-frame:not(.current){transition:opacity 1.35s ease,transform 1.35s ease}
   .motorway path{stroke-dasharray:7 93;animation:tailLight 4.4s infinite linear;filter:drop-shadow(0 0 4px #ff734c)}
   .motorway path+path{stroke-dasharray:4 96;animation-delay:-2s;animation-duration:3.7s}
-  .cinema.paused .cinema-frame,.cinema.paused .motorway path{animation-play-state:paused}
+  .cinema.paused .motorway path{animation-play-state:paused}
   .cinema #headline b{animation:typeLift 1.08s .16s var(--ease-out) both}
   .cinema #headline>span+span b{animation-delay:.31s}
   .cinema #headline i{animation:signalIn .59s .86s var(--ease-out) both}
@@ -161,7 +159,6 @@ body .skip:focus{z-index:1000}
   .page-front h1{animation-delay:.2s}
   .polished-home .header .brand{animation:brandIn 1.2s var(--ease-out) both}
 }
-@keyframes cityGlide{from{transform:scale(1.065)}to{transform:scale(1)}}
 @keyframes typeLift{from{transform:translateY(112%) rotate(3deg)}to{transform:none}}
 @keyframes signalIn{0%{transform:scale(0)}64%{transform:scale(1.18)}100%{transform:scale(1)}}
 @keyframes tailLight{from{stroke-dashoffset:100;opacity:0}16%,84%{opacity:1}to{stroke-dashoffset:0;opacity:0}}
@@ -392,12 +389,8 @@ body main .text-link,.business-card a,.round-link,.detail-index a{outline-offset
 }
 @media(max-width:345px){.accordion-action{gap:5px;font-size:11px}.representative-accordion>summary strong{font-size:17px}.accordion-action b{width:32px;height:32px}.cinema-link{font-size:12px}}
 @media(prefers-reduced-motion:no-preference){
- .portrait-block figure.in-view,.officer-card.in-view figure{animation:imageWipe 1s var(--ease-out) both}
  .moment-layout.in-view,.representative-intro.in-view,.subpage .container.in-view{animation:copyIn .82s var(--ease-out) both}
- .officer-card:nth-child(2).in-view figure{animation-delay:.09s}
- .officer-card:nth-child(3).in-view figure{animation-delay:.18s}
 }
-@keyframes imageWipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 body .header:not(.over-photo){background:white}
 body .header.over-photo{background:linear-gradient(180deg,#01091445,transparent)}
 @media(max-width:760px){
