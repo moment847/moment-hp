@@ -4,6 +4,7 @@
 
 - [私たちについて](https://moment-tokyo.jp/about)
 - [事業内容](https://moment-tokyo.jp/services)
+- [開発事例](https://moment-tokyo.jp/cases) 建物OS、看護師と施設のマッチング、人材データベース、不動産書類のAI読み取り
 
 ## テクノロジーコンサルティングとAIソリューション
 

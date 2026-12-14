@@ -1,0 +1,72 @@
+/* First visit to the corporate site */
+html[data-moment-opening="pending"]::after {
+  content:""; position:fixed; inset:0; background:white; z-index:9999; pointer-events:none;
+  animation:opening-timeout 1.3s steps(1,end) both;
+}
+html[data-moment-opening="playing"] {overscroll-behavior:none;overflow:hidden}
+html[data-moment-opening] :is(.header .brand,.cinema *,.page-front *, .cases-cover *) {
+  animation-play-state:paused!important;
+}
+.moment-opening[open] {
+  background:#fff; color:#171a1c; border:0; position:fixed; inset:0; padding:0;
+  width:100%; max-width:none; height:100%; height:100dvh; max-height:none; margin:0;
+  overflow:hidden; display:grid; place-items:center; touch-action:manipulation;
+}
+.moment-opening::backdrop {background:white}
+.opening-brand {
+  display:flex; align-items:center; flex-direction:column; position:relative;
+  width:min(96vw,740px,106svh); gap:clamp(24px,5svh,52px); transform:translateY(-2svh);
+}
+.opening-logo {
+  width:48%; aspect-ratio:1.69; overflow:hidden;
+  animation:opening-lift .94s cubic-bezier(.18,.65,.38,1) both;
+}
+.opening-logo img {display:block; width:100%; height:auto}
+.opening-strokes {
+  position:absolute; top:-9%; left:0; width:100%; color:#f36127; pointer-events:none;
+}
+.opening-strokes path {stroke-dasharray:1;animation:opening-ribbon 1.24s .08s ease both}
+.opening-strokes path:nth-child(even) {animation-delay:.22s;stroke-width:.75}
+#opening-message {
+  color:#171a1c; font:500 clamp(15px,4.6vw,30px)/1.65 var(--book); letter-spacing:.1em;
+  padding-left:.1em; text-align:center; white-space:nowrap;
+  animation:opening-line .68s .32s var(--ease-out) both;
+}
+.opening-skip {
+  position:absolute; right:calc(env(safe-area-inset-right,0px) + clamp(18px,3vw,38px));
+  top:calc(env(safe-area-inset-top,0px) + clamp(15px,3vh,26px));
+  display:flex; align-items:center; justify-content:center; gap:7px;
+  border-radius:100px; border:1px solid #d6d5d0; padding:6px 14px 6px 18px;
+  color:var(--ink); font-size:13px; min-height:44px; background:white; cursor:pointer; z-index:1;
+}
+.opening-skip svg {color:var(--orange)}
+.opening-skip:focus-visible {outline:2px solid var(--orange);outline-offset:-1px}
+.opening-skip:hover {border-color:var(--orange)}
+.moment-opening.is-leaving[open],.moment-opening.is-leaving::backdrop {animation:opening-out .24s ease both}
+@keyframes opening-timeout {to{visibility:hidden}}
+@keyframes opening-lift {
+  0% {opacity:0;transform:translateY(26px) scale(.89) rotate(-3deg)}
+  52% {opacity:1;transform:translateY(-5px) scale(1.014) rotate(1deg)}
+  76% {transform:translateY(2px) scale(.995)}
+  100% {transform:none}
+}
+@keyframes opening-ribbon {
+  0% {stroke-dashoffset:1;opacity:0}
+  40% {opacity:.75}
+  100% {stroke-dashoffset:0;opacity:.27}
+}
+@keyframes opening-line {from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:none}}
+@keyframes opening-out {to{opacity:0}}
+@media (max-width:600px) {
+  .opening-logo {width:59%}
+  .opening-strokes {width:120%;left:-10%;top:-6%}
+  .opening-brand {gap:34px}
+}
+@media (max-height:470px) and (orientation:landscape) {
+  .opening-logo {width:43%}
+  .opening-brand {gap:16px;transform:none}
+  #opening-message {font-size:clamp(15px,5vh,22px)}
+}
+@media (prefers-reduced-motion:reduce) {
+  html[data-moment-opening="pending"]::after,.moment-opening[open] {display:none}
+}

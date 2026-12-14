@@ -1,0 +1,111 @@
+/* Project portfolio */
+body.case-page {background:white}
+.case-page main {padding-top:var(--mast)}
+.cases-cover {
+  position:relative; isolation:isolate; overflow:hidden; background:#fce8d7;
+  display:grid; align-items:center; min-height:clamp(288px,30vw,550px);
+}
+.cases-cover img {position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%; z-index:-1}
+.cases-cover p,.case-team p[lang] {font:italic 400 clamp(54px,7.45vw,152px)/1.12 var(--serif); letter-spacing:-.052em}
+.cases-cover h1 {
+  display:flex; align-items:center;gap:18px; margin-top:23px;
+  font-size:clamp(22px,2vw,36px); letter-spacing:.075em;line-height:1.55;
+}
+.cases-cover h1:before {content:"";width:45px;height:2px;background:var(--orange)}
+.project-index {
+  display:grid;grid-template-columns:repeat(4,1fr);
+  padding-block:clamp(28px,3.2vw,54px);border-bottom:1px solid var(--line);
+}
+.project-index a {
+  display:flex;align-items:center;gap:clamp(8px,1vw,18px);padding:8px 1.65vw;min-height:48px;
+  font-weight:600;font-size:clamp(13px,1.04vw,18px);letter-spacing:.035em;line-height:1.6;
+}
+.project-index a+a {border-left:1px solid var(--line)}
+.project-index a:first-child {padding-left:0}
+.project-index a:last-child {padding-right:0}
+.project-index span {font:italic 400 clamp(23px,2vw,34px)/1 var(--serif);color:#c63e12}
+.project-index svg {flex:none;width:19px;height:19px;margin-left:auto}
+.project-index a:hover {color:#bd360c}
+.project {
+  border-bottom:1px solid var(--line);padding-block:clamp(65px,7vw,118px);
+  display:grid;grid-template-columns:39% 1fr;grid-template-rows:auto auto 1fr;
+  column-gap:7.5%;align-items:start;scroll-margin-top:calc(-1 * clamp(34px,4vw,74px));
+}
+.project:last-child {border:0}
+.project figure {grid-area:1/1/4; position:sticky; top:calc(var(--mast) + 40px)}
+.project img {width:100%;aspect-ratio:1;object-fit:cover}
+.project-meta,.project h2,.project-desc {grid-column:2;min-width:0}
+.project-meta {display:flex;align-items:center;flex-wrap:wrap;column-gap:15px;row-gap:10px}
+.project-number {font:italic 400 clamp(36px,3.6vw,62px)/1 var(--serif);letter-spacing:-.045em;color:#d34111}
+.project-meta [lang] {font:500 clamp(10px,.82vw,14px)/1.55 var(--roman);letter-spacing:.11em;text-transform:uppercase}
+.project-client {font-size:clamp(12px,.94vw,16px);letter-spacing:.04em;border-left:1px solid #babbb5;padding-left:15px;color:#565753}
+.project h2,.case-team h2 {
+  font-size:clamp(25px,2.45vw,43px);line-height:1.48;letter-spacing:.015em;
+  margin:clamp(18px,1.8vw,32px) 0 20px;font-weight:600;
+  word-break:auto-phrase; text-wrap:balance; overflow-wrap:anywhere;
+}
+.project-desc p,.case-team p:not([lang]) {font-size:clamp(15px,1.08vw,18px);line-height:2;letter-spacing:.025em;color:#424541}
+.project-desc ul {padding:0;list-style:none;margin:clamp(24px,2.5vw,46px) 0 0}
+.project-desc li {position:relative;padding:20px 0 21px;border-top:1px solid var(--line)}
+.project-desc li:before {content:"";position:absolute;top:-1px;left:0;width:32px;height:2px;background:var(--signal)}
+.project-desc li:last-child {padding-bottom:0}
+.project-desc h3 {font-size:clamp(17px,1.3vw,22px);letter-spacing:.025em;line-height:1.65;font-weight:600}
+.project-desc li p {margin-top:7px;color:#535550;font-size:clamp(14px,1.02vw,17px);line-height:1.95}
+.case-team {background:var(--paper);padding-block:clamp(68px,7.5vw,130px)}
+.case-team>.wrap {display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:9%}
+.case-team img {width:100%;aspect-ratio:1.08;object-fit:cover;object-position:50% 32%}
+.case-team p[lang] {font-size:clamp(50px,5.2vw,100px)}
+.case-team p+p {margin-top:1.2em}
+.case-team .case-links {gap:12px;margin-top:32px}
+.case-team .case-links .text-link {margin:0}
+@media(min-width:1800px){
+  .cases-cover .wrap {width:calc(100% - 2 * var(--edge))}
+}
+@media(max-width:1020px){
+  .project-index a {padding-inline:12px;letter-spacing:0;gap:7px}
+  .project-index svg {width:16px}
+  .project {grid-template-columns:36% 1fr;column-gap:6%}
+  .project-meta {column-gap:10px}
+  .project-client {padding-left:10px}
+  .case-team>.wrap {gap:5%}
+  .case-team img {aspect-ratio:3/4}
+}
+@media(max-width:760px){
+  .cases-cover {min-height:clamp(224px,56vw,314px)}
+  .cases-cover img {object-position:33% center}
+  .cases-cover p {font-size:clamp(43px,10.8vw,65px);max-width:3.6em;line-height:.96;letter-spacing:-.035em}
+  .cases-cover h1 {font-size:18px;gap:12px;margin-top:18px}
+  .cases-cover h1:before {width:30px}
+  .project-index {grid-template-columns:repeat(2,minmax(0,1fr));padding-block:16px}
+  .project-index a {padding:10px 0;min-height:53px;font-size:clamp(12px,3.25vw,15px);gap:9px}
+  .project-index a:nth-child(odd) {border-left:none;padding-right:14px}
+  .project-index a:nth-child(even) {padding-left:14px}
+  .project-index span {font-size:20px}
+  .project {display:flex;flex-direction:column;padding:48px 0 56px;scroll-margin-top:-33px}
+  .project h2 {font-size:clamp(23px,5.8vw,34px); margin:16px 0 22px}
+  .project figure {position:static; width:100%}
+  .project img {aspect-ratio:1.38}
+  #nursing img {object-position:center 32%}
+  #building img {object-position:center 25%}
+  .project-number {font-size:34px}
+  .project-meta [lang] {font-size:10px;letter-spacing:.07em}
+  .project-client {font-size:11px}
+  .project-desc {margin-top:24px}
+  .project-desc p,.case-team p:not([lang]) {font-size:15px;line-height:1.95}
+  .project-desc h3 {font-size:16px}
+  .project-desc li p {font-size:14px;line-height:1.93}
+  .case-team>.wrap {grid-template-columns:1fr;gap:36px}
+  .case-team p[lang] {font-size:clamp(42px,12vw,65px)}
+  .case-team h2 {font-size:23px}
+  .case-team img {aspect-ratio:1.38;object-position:50% 33%}
+}
+@media(max-width:374px){
+  .cases-cover img {object-position:25% center}
+  .project-index a {font-size:11px;gap:6px}
+  .project-index a:nth-child(odd) {padding-right:8px}
+  .project-index a:nth-child(even) {padding-left:8px}
+  .project-index span {font-size:17px}
+  .project-meta {column-gap:7px}
+  .project-meta [lang] {font-size:9px}
+  .project-client {padding-left:7px}
+}
